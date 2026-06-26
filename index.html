@@ -6,6 +6,71 @@
     <title>Avaliação 03</title>
   </head>
   <body>
-    <main></main>
+    <main>
+      <section>
+        <h2>Formulário de Informações Sobre o Lote</h2>
+
+        <form id="form">
+          <div class="container_input">
+            <label>
+              Quadra:
+              <input
+                type="text"
+                name="quadra"
+                placeholder="Informe o número da quadra"
+                required
+              />
+            </label>
+          </div>
+
+          <div class="container_input">
+            <label>
+              Lote:
+              <input
+                type="text"
+                name="lote"
+                placeholder="Informe o número do lote"
+                required
+              />
+            </label>
+          </div>
+
+          <div class="container_input">
+            <label>
+              Comprimento (m)
+              <input
+                type="number"
+                name="comprimento"
+                placeholder="Informe o comprimento do lote"
+                required
+              />
+            </label>
+          </div>
+
+          <div class="container_input">
+            <label>
+              Largura (m)
+              <input
+                type="number"
+                name="largura"
+                placeholder="Informe a largura do lote"
+                required
+              />
+            </label>
+
+            <div class="btns">
+              <button type="submit" class="btn">Cadastrar</button>
+              <button type="reset" class="btn">Limpar</button>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <section id="cards-wrapper">
+        <h2>Lotes Registrados</h2>
+
+        <div id="cards-container"></div>
+      </section>
+    </main>
   </body>
 </html>
