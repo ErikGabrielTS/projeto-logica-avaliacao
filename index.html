@@ -4,6 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Avaliação 03</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css"
+      integrity="sha512-NmLkDIU1C/C88wi324HBc+S2kLhi08PN5GDeUVVVC/BVt/9Izdsc9SVeVfA1UZbY3sHUlDSyRXhCzHfr6hmPPw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
     <link rel="stylesheet" href="css/style.css" />
     <script type="module" src="js/scripts.js" defer></script>
   </head>
@@ -39,24 +46,28 @@
 
           <div class="container_input">
             <label>
-              Comprimento (m)
+              Comprimento (m):
               <input
                 type="number"
                 name="comprimento"
                 placeholder="Informe o comprimento do lote"
                 required
+                min="0.01"
+                step="0.01"
               />
             </label>
           </div>
 
           <div class="container_input">
             <label>
-              Largura (m)
+              Largura (m):
               <input
                 type="number"
                 name="largura"
                 placeholder="Informe a largura do lote"
                 required
+                min="0.01"
+                step="0.01"
               />
             </label>
 
@@ -71,7 +82,9 @@
       <section id="cards-wrapper">
         <h2>Lotes Registrados</h2>
 
-        <div id="cards-container"></div>
+        <div id="cards-container">
+          <p>Ainda não há lotes cadastrados.</p>
+        </div>
       </section>
     </main>
   </body>
