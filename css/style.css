@@ -1,0 +1,142 @@
+body {
+  background-color: #0a2947;
+  box-sizing: border-box;
+  font-size: 1rem;
+  margin: 48px 0;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+}
+
+h2 {
+  font-weight: 700;
+  font-size: 2rem;
+}
+
+strong {
+  font-weight: 700;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 70%;
+  margin: 0 auto;
+  font-size: 1.1rem;
+}
+
+label input {
+  border-radius: 4px;
+  border: none;
+  padding: 12px;
+}
+
+#form-wrapper,
+#cards-wrapper {
+  width: 50%;
+  border-radius: 12px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+}
+
+#form-wrapper {
+  background-color: #f3e4c9;
+  gap: 24px;
+}
+
+#cards-wrapper {
+  background-color: #d3d4c0;
+}
+
+#form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.btns {
+  margin: 16px auto;
+  margin-bottom: 0;
+  display: flex;
+  gap: 16px;
+}
+
+.btn {
+  padding: 8px 16px;
+  background-color: #8b5e3c;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+#cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px 0;
+  justify-content: space-around;
+}
+
+.card {
+  background-color: #8b5e3c;
+  border-radius: 12px;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  padding: 24px;
+  width: 100%;
+  max-width: 320px;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.25);
+}
+
+.card h3 {
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+  padding-bottom: 8px;
+}
+
+.card ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card ul li {
+  color: #f8fafc;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card ul li:last-child {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed rgba(255, 255, 255, 0.3);
+  color: #f3e4c9;
+  font-weight: 700;
+  font-size: 1rem;
+}

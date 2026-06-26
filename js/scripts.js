@@ -54,20 +54,22 @@ const atualizarCardsLotes = (lotes) => {
             <ul>
                 <li><span>Comprimento</span><strong>${lote.comprimento
                   .toFixed(2)
-                  .replace(".", ",")} (m)</strong></li>
+                  .replace(".", ",")} m</strong></li>
                 <li><span>Largura</span><strong>${lote.largura
                   .toFixed(2)
-                  .replace(".", ",")} (m)</strong></li>
+                  .replace(".", ",")} m</strong></li>
                 <li><span>Área</span><strong>${lote.area
                   .toFixed(2)
-                  .replace(".", ",")} (m2)</strong></li>
+                  .replace(".", ",")} m2</strong></li>
                 <li><span>Valor do lote</span><strong>R$ ${lote.valor
                   .toFixed(2)
                   .replace(".", ",")}</strong></li>
                 <li>
-                    <span>Valor adicional</span><strong>R$ ${lote.valorAdicional
-                      .toFixed(2)
-                      .replace(".", ",")}</strong>
+                    <span>Valor adicional</span><strong>${
+                      lote.valorAdicional === 0
+                        ? "Isento"
+                        : `R$ ${lote.valorAdicional.toFixed(2).replace(".", ",")}`
+                    }</strong>
                 </li>
                 <li><span>Valor Final</span><strong>R$ ${(
                   lote.valor + lote.valorAdicional
