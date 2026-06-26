@@ -1,3 +1,9 @@
+import {
+  calcularArea,
+  calcularValorAdicional,
+  calcularValorLote,
+} from "./calculos_scripts";
+
 const form = document.getElementById("form");
 const divCards = document.getElementById("cards-container");
 
@@ -12,11 +18,16 @@ form.addEventListener("submit", (event) => {
   const lote = formData.get("lote");
   const comprimento = Number(formData.get("comprimento"));
   const largura = Number(formData.get("largura"));
+  const area = calcularArea(comprimento, largura);
+  const valorLote = calcularValorLote(area);
 
   const lote = {
     descricao: `Quadra ${quadra} - Lote ${lote}`,
     comprimento: comprimento,
     largura: largura,
+    area: area,
+    valor: valorLote,
+    valorAdicional: calcularValorAdicional(valorLote),
   };
 
   adicionarLote(lote);
