@@ -33,6 +33,8 @@ form.addEventListener("submit", (event) => {
   adicionarLote(lote);
 
   atualizarCardsLotes(lotesList);
+
+  form.reset();
 });
 
 const adicionarLote = (lote) => {
